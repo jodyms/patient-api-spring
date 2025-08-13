@@ -1,0 +1,5 @@
+com/example/patientapi/PatientApiApplication.class
+com/example/patientapi/entity/Pasien.class
+com/example/patientapi/controller/PasienController.class
+com/example/patientapi/repository/PasienRepository.class
+com/example/patientapi/service/PasienService.class
